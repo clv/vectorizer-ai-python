@@ -1,5 +1,5 @@
 [tool.poetry]
-name = "vectorizer_ai"
+name = "vectorizer-ai-sdk"
 version = "1.0.0"
 description = "Vectorizer.AI API"
 authors = ["Vectorizer.AI Support <support@vectorizer.ai>"]

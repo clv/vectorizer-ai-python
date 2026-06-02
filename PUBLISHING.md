@@ -1,6 +1,6 @@
 # Publishing
 
-Python package: `vectorizer-ai`
+Python package: `vectorizer-ai-sdk`
 
 Publishing uses PyPI Trusted Publishing from GitHub Actions. Configure a pending trusted publisher in PyPI with:
 
